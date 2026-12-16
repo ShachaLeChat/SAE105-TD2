@@ -8,6 +8,7 @@ with open('ADECal.csv',newline='') as csvfile:
 
 # print(emploi_du_temps)
 
+
 def nettoyage() :
     for i in range(len(emploi_du_temps)) :
         emploi_du_temps[i][3] = emploi_du_temps[i][3].replace("\n", " ").replace("\r", "")
@@ -15,3 +16,6 @@ def nettoyage() :
 
 # print(nettoyage())
 
+
+def emploi_du_temps_propre() :
+    
