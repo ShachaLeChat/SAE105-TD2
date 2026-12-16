@@ -6,7 +6,12 @@ with open('ADECal.csv',newline='') as csvfile:
     for row in reader:
         emploi_du_temps.append(row)
 
-print(emploi_du_temps)
+# print(emploi_du_temps)
 
 def nettoyage() :
-    
+    for i in range(len(emploi_du_temps)) :
+        emploi_du_temps[i][3] = emploi_du_temps[i][3].replace("\n", " ").replace("\r", "")
+    return emploi_du_temps
+
+# print(nettoyage())
+
